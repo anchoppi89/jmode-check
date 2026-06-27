@@ -1,0 +1,14 @@
+{
+  "name": "jmode-check",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Strict JSON scanner for model output with first-byte error reporting.",
+  "author": "Jonas Dekker",
+  "license": "MIT",
+  "bin": { "jmode": "src/cli.ts" },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/checker.ts && node --experimental-strip-types --check src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  }
+}
